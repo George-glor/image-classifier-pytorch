@@ -1,0 +1,27 @@
+# configs/config.yaml
+
+data:
+  dataset: "CIFAR10"
+  data_dir: "data/"
+  batch_size: 64
+  num_workers: 2
+
+model:
+  name: "SimpleCNN"
+  num_classes: 10
+
+training:
+  epochs: 5
+  lr: 0.001
+  device: "cpu"
+  save_dir: "checkpoints/"
+  log_dir: "logs/"
+
+optimizer:
+  type: "Adam"
+  args:
+    betas: [0.9, 0.999]
+
+scheduler:
+  step_size: 5
+  gamma: 0.5

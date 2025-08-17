@@ -1,0 +1,18 @@
+# pyproject.toml
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyclassify"
+version = "0.1.0"
+description = "Image classifier with PyTorch"
+authors = [{name = "Your Name", email = "you@example.com"}]
+readme = "README.md"
+requires-python = ">=3.8"
+
+[tool.setuptools.packages]
+find = {where = ["src"]}
+
+[tool.setuptools.package-dir]
+"" = "src"
